@@ -6,12 +6,13 @@ Custom Node.js base images with `pnpm` (via corepack), `dumb-init`, `curl`, and 
 
 | Tag | Node.js version | Base image | Status |
 |-----|----------------|------------|--------|
-| `26` | Latest Node 26.x | Debian Trixie slim | Current |
-| `26.3` | 26.3.x | Debian Trixie slim | Current |
-| `24` | Latest Node 24.x | Debian Bookworm slim | Active LTS |
-| `24.15` | 24.15.x | Debian Bookworm slim | Active LTS |
-| `24.14` | 24.14.x | Debian Bookworm slim | Active LTS |
-| `24.13` | 24.13.x | Debian Bookworm slim | Active LTS |
+| `26` | Latest Node 26.x | Debian Trixie slim | Active LTS |
+| `26.3` | 26.3.x | Debian Trixie slim | Active LTS |
+| `24` | Latest Node 24.x | Debian Bookworm slim | Maintenance LTS |
+| `24.15` | 24.15.x | Debian Bookworm slim | Maintenance LTS |
+| `24.14` | 24.14.x | Debian Bookworm slim | Maintenance LTS |
+| `24.13` | 24.13.x | Debian Bookworm slim | Maintenance LTS |
+| `24-trixie` | Latest Node 24.x | Debian Trixie slim | Maintenance LTS |
 | `22` | Latest Node 22.x | Debian Bookworm slim | Maintenance LTS |
 | `22.22` | 22.22.x | Debian Bookworm slim | Maintenance LTS |
 | `22.14` | 22.14.x | Debian Bookworm slim | Maintenance LTS |

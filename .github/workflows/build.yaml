@@ -22,17 +22,21 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          # Node 26 (Active LTS)
           - BASE_IMAGE: "node:26-trixie-slim"
             TAG_VERSION: "26"
           - BASE_IMAGE: "node:26.12-trixie-slim"
             TAG_VERSION: "26.12"
           - BASE_IMAGE: "node:26.13-trixie-slim"
             TAG_VERSION: "26.13"
-          # Node 24 (Active LTS)
+          # Node 24 (Maintenance LTS)
           - BASE_IMAGE: "node:24-bookworm-slim"
             TAG_VERSION: "24"
           - BASE_IMAGE: "node:24.22-bookworm-slim"
             TAG_VERSION: "24.22"
+          # Node 24 on Debian 13. Opt-in tags: 24 and 24.22 stay on bookworm.
+          - BASE_IMAGE: "node:24-trixie-slim"
+            TAG_VERSION: "24-trixie"
           # Node 22 (Maintenance LTS)
           - BASE_IMAGE: "node:22-bookworm-slim"
             TAG_VERSION: "22"
