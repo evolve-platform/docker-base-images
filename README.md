@@ -12,6 +12,8 @@ Custom Node.js base images with `pnpm` (via corepack), `dumb-init`, `curl`, and 
 | `24.15` | 24.15.x | Debian Bookworm slim | Active LTS |
 | `24.14` | 24.14.x | Debian Bookworm slim | Active LTS |
 | `24.13` | 24.13.x | Debian Bookworm slim | Active LTS |
+| `24-trixie` | Latest Node 24.x | Debian Trixie slim | Active LTS |
+| `24.22-trixie` | 24.22.x | Debian Trixie slim | Active LTS |
 | `22` | Latest Node 22.x | Debian Bookworm slim | Maintenance LTS |
 | `22.22` | 22.22.x | Debian Bookworm slim | Maintenance LTS |
 | `22.14` | 22.14.x | Debian Bookworm slim | Maintenance LTS |
