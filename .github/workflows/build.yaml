@@ -32,9 +32,9 @@ jobs:
           # Node 24 (Maintenance LTS)
           - BASE_IMAGE: "node:24-bookworm-slim"
             TAG_VERSION: "24"
-          - BASE_IMAGE: "node:24.22-bookworm-slim"
-            TAG_VERSION: "24.22"
-          # Node 24 on Debian 13. Opt-in tags: 24 and 24.22 stay on bookworm.
+          - BASE_IMAGE: "node:24.24-bookworm-slim"
+            TAG_VERSION: "24.24"
+          # Node 24 on Debian 13. Opt-in tags: 24 and 24.24 stay on bookworm.
           - BASE_IMAGE: "node:24-trixie-slim"
             TAG_VERSION: "24-trixie"
           # Node 22 (Maintenance LTS)
