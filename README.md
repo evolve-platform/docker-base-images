@@ -7,27 +7,22 @@ Custom Node.js base images with `pnpm` (via corepack), `dumb-init`, `curl`, and 
 | Tag | Node.js version | Base image | Status |
 |-----|----------------|------------|--------|
 | `26` | Latest Node 26.x | Debian Trixie slim | Active LTS |
-| `26.3` | 26.3.x | Debian Trixie slim | Active LTS |
+| `26.13` | 26.13.x | Debian Trixie slim | Active LTS |
+| `26.12` | 26.12.x | Debian Trixie slim | Active LTS |
 | `24` | Latest Node 24.x | Debian Bookworm slim | Maintenance LTS |
-| `24.15` | 24.15.x | Debian Bookworm slim | Maintenance LTS |
-| `24.14` | 24.14.x | Debian Bookworm slim | Maintenance LTS |
-| `24.13` | 24.13.x | Debian Bookworm slim | Maintenance LTS |
+| `24.24` | 24.24.x | Debian Bookworm slim | Maintenance LTS |
 | `24-trixie` | Latest Node 24.x | Debian Trixie slim | Maintenance LTS |
 | `22` | Latest Node 22.x | Debian Bookworm slim | Maintenance LTS |
-| `22.22` | 22.22.x | Debian Bookworm slim | Maintenance LTS |
-| `22.14` | 22.14.x | Debian Bookworm slim | Maintenance LTS |
+| `22.23` | 22.23.x | Debian Bookworm slim | Maintenance LTS |
 
-## Hardened (minimal) tags — preview
-
-> [!WARNING]
-> These tags are a preview. Contents and tags may change without notice. Do not use them for production workloads yet.
+## Hardened (minimal) tags
 
 Built on [Docker Hardened Images](https://hub.docker.com/hardened-images/catalog/dhi/node) (Debian 13). Multi-arch (`amd64`/`arm64`).
 
 | Tag | Use | Contents | Status |
 |-----|-----|----------|--------|
-| `26-min-dev` | Build stage | Runs as root. Shell, apt, npm, `pnpm`, `dumb-init`, `curl`, `unzip`. | Preview |
-| `26-min` | Runtime stage | Runs as `node` (uid 1000). No shell or package manager. Adds `dumb-init` only. | Preview |
+| `26-min-dev` | Build stage | Runs as root. Shell, apt, npm, `pnpm`, `dumb-init`, `curl`, `unzip`. | Active LTS |
+| `26-min` | Runtime stage | Runs as `node` (uid 1000). No shell or package manager. Adds `dumb-init` only. | Active LTS |
 
 ### Usage
 
@@ -56,7 +51,7 @@ CMD ["node", "dist/index.js"]
 ## Usage
 
 ```dockerfile
-FROM ghcr.io/evolve-platform/node:26.3
+FROM ghcr.io/evolve-platform/node:26.13
 ```
 
 ## Authentication
